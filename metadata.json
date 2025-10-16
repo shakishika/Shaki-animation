@@ -1,0 +1,5 @@
+{
+  "name": "Shaki Animation",
+  "description": "An application for creating consistent cartoon character images using AI. Users can upload reference character and background images, provide a prompt, and generate new scenes.",
+  "requestFramePermissions": []
+}
